@@ -1,288 +1,45 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
-<meta http-equiv="Content-Type" content="text/html; charset=utf-8" >
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width" />
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <title>Benjamin Chia</title>
-    <link rel ="shortcut icon" href = "img/favicon.ico">
- 
-    <link rel="stylesheet" href="style.css" media="screen" />
-    <link href="https://fonts.googleapis.com/css?family=Quicksand&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css?family=Righteous&display=swap" rel="stylesheet">
-
-     <script src="scripts/modernizr.js"></script>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benji Chia</title>
+  <meta name="description" content="Benji Chia — mechanical engineer, co-founder and CEO of Hardware FYI.">
+  <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="static/style.css">
 </head>
-
 <body>
+  <header>
+    <p>Benji Chia</p>
+  </header>
 
+  <main>
+    <nav>
+      <ul>
+        <li><a href="about/">About</a></li>
+        <li><a href="now/">Now</a></li>
+        <li><a href="projects/">Projects</a></li>
+        <li><a href="writing/">Writing</a></li>
+        <li><a href="cv/">CV</a></li>
+      </ul>
+    </nav>
 
-    
-    <a href="#cd-nav" class="cd-nav-trigger">Menu 
-        <span class="cd-nav-icon"></span>
+    <section class="content hero">
+      <div class="cut" id="cut" aria-hidden="true"><canvas id="toolpath"></canvas></div>
+      <p id="gcode" aria-hidden="true"></p>
+      <blockquote>the press release<br>is rarely the story<span class="cursor" aria-hidden="true"></span></blockquote>
+      <div>
+        <h1>Hi, I'm Benji.</h1>
+        <p>Co-founder &amp; CEO @ <a href="https://www.hardwarefyi.com/">Hardware FYI</a>, writing about hardware and the companies building it.</p>
+        <p>Before that, <a href="cv/">Mill</a> (founding engineer), <a href="cv/">Gradient</a>, and <a href="cv/">Northrop Grumman</a>.</p>
+        <p>Currently, putting together <a href="https://kinetic.hardwarefyi.com/">Kinetic 2027</a>.</p>
+        <p class="links"><a href="https://www.linkedin.com/in/bjchia/">linkedin</a> / <a href="https://substack.com/@benjichia">substack</a> / <a href="mailto:info@hardwarefyi.com">email</a></p>
+      </div>
+    </section>
+  </main>
+  <script src="static/parts.js"></script>
+  <script src="static/toolpath.js"></script>
 
-        <svg x="0px" y="0px" width="54px" height="54px" viewBox="0 0 54 54">
-            <circle fill="transparent" stroke="#90D4C5" stroke-width="2" cx="27" cy="27" r="25" stroke-dasharray="157 157" stroke-dashoffset="157"></circle>
-        </svg>
-    </a>
-        
-    <div id="cd-nav" class="cd-nav">
-        <div class="cd-navigation-wrapper">
-            <div class="cd-half-block">
-
-
-                <nav>
-                    <ul class="cd-primary-nav">
-                        <li><a href="index.html" class="selected">Home</a></li>
-                        <li><a href="profile.html">About</a></li>
-                        <li><a href="news.html">Posts</a></li>
-                    </ul>
-                </nav>
-            </div><!-- .cd-half-block -->
-            
-            <div class="cd-half-block">
-                <address>
-                    <ul class="cd-contact-info">
-                        <li><a href="mailto:bjchia@ucdavis.edu">Contact Me</a></li>
-                    </ul>
-                    <ul class="cd-contact-socials">
-                        <li><a href="https://linkedin.com/in/bjchia">LinkedIn</a></li>   
-                        <li><a href="https://medium.com/@bjchia">Medium</a></li>   
-                        <li><a href="mailto:bjchia@ucdavis.edu">Email</a></li>  
-                    </ul>
-                </address>
-            </div> <!-- .cd-half-block -->
-        </div> <!-- .cd-navigation-wrapper -->
-    </div> <!-- .cd-nav -->
-
-    <div class="site-container">
-
-        <header class="site-header cf">
-            <div class="site-title"><a href="index.html">bc</a></div>
-
-            <div class="cf"></div>
-
-            <div class="site-tagline">
-                <p>Hello!  I'm <strong>Benji.</strong> </p>
-                <p> Currently brewing up new ideas at <a href="https://www.chewielabs.com" target="_blank">Chewie Labs.</a> </p>
-                <hr class = "new1">
-                    <small> Previously: <a href="https://www.varian.com/" target="_blank">Varian.</a>, <a href="https://www.treau.cool" target="_blank">Treau</a>, <a href="https://www.northropgrumman.com/" target="_blank">Northrop Grumman</a>, <a href="https://www.bostonscientific.com/en-US/Home.html" target="_blank">Boston Scientific</a> <small>
-                <div class="mouse"> 
-                <div class="scroll"></div>
-                </div>
-            </div>
-            </div>
-
-        </header><!-- / .site-header -->
-
-        <section class="site-content">
-            
-            
-            <div class="projects-feed cf">
-
-                <article class="project cf">
-                    <a href="teslaboards.html" title="Craft Tamale">
-                        <div class="thumb">
-                            <div data-picture data-alt="">
-                                <div data-src="img/Isometric_Light.jpg"></div>
-                                
-                                <!--[if (lt IE 9) & (!IEMobile)]>
-                                <div data-src="img/portfolio-1.jpg"></div>
-                                <![endif]-->
-                                
-                                <noscript>
-                                    <img src="img/Isometric_Light.jpg" alt="" />
-                                </noscript>
-                            </div>
-                        </div>
-
-                        <div class="project-content-container">
-                            <div class="project-content">
-                                <div class="table">
-                                    <div class="table-cell">
-                                        <h2 class="thumbnail-title">Teslaboard Electric Skateboard</h2>
-                                        
-                                        <p class="thumbnail-description">Product Design, Consumer Electronics</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="overlay"></div>
-                    </a>
-                </article>
-                <article class="project cf">
-                    <a href="northropgrumman.html" title="IKEA Singapore">
-                        <div class="thumb">
-                            <div data-picture data-alt="">
-                                <div data-src="img/portfolio-2.jpg"></div>
-                                
-                                <!--[if (lt IE 9) & (!IEMobile)]>
-                                <div data-src="img/portfolio-2.jpg"></div>
-                                <![endif]-->
-                                
-                                <noscript>
-                                    <img src="img/portfolio-2.jpg" alt="" />
-                                </noscript>
-                            </div>
-                        </div>
-
-                        <div class="project-content-container">
-                            <div class="project-content">
-                                <div class="table">
-                                    <div class="table-cell">
-                                        <h2 class="thumbnail-title">Northrop Grumman</h2>
-                                        
-                                        <p class="thumbnail-description">Mechatronics, Project Management</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="overlay"></div>
-                    </a>
-                </article>
-                <article class="project cf">
-                    <a href="bostonscientific.html" title="Comuna">
-                        <div class="thumb">
-                            <div data-picture data-alt="">
-                                <div data-src="img/portfolio-3.png"></div>
-                                
-                                <!--[if (lt IE 9) & (!IEMobile)]>
-                                <div data-src="img/portfolio-3.jpg"></div>
-                                <![endif]-->
-                                
-                                <noscript>
-                                    <img src="img/portfolio-3.png" alt="" />
-                                </noscript>
-                            </div>
-                        </div>
-
-                        <div class="project-content-container">
-                            <div class="project-content">
-                                <div class="table">
-                                    <div class="table-cell">
-                                        <h2 class="thumbnail-title">Boston Scientific</h2>
-                                        
-                                        <p class="thumbnail-description">Research & Development, Mechanical Testing</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="overlay"></div>
-                    </a>
-                </article>
-                <article class="project cf">
-                    <a href="#0" title="Nike 'Strawberry Lace' Pack">
-                        <div class="thumb">
-                            <div data-picture data-alt="">
-                                <div data-src="img/portfolio-4.jpg"></div>
-                                
-                                <!--[if (lt IE 9) & (!IEMobile)]>
-                                <div data-src="img/portfolio-4.jpg"></div>
-                                <![endif]-->
-                                
-                                <noscript>
-                                    <img src="img/portfolio-4.jpg" alt="" />
-                                </noscript>
-                            </div>
-                        </div>
-
-                        <div class="project-content-container">
-                            <div class="project-content">
-                                <div class="table">
-                                    <div class="table-cell">
-                                        <h2 class="thumbnail-title">Punch Activated Flame thrower</h2>
-                                        
-                                        <p class="thumbnail-description">Arduino, Soldering, Prototyping</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="overlay"></div>
-                    </a>
-                </article>
-                <article class="project cf">
-                    <a href="#0" title="Wearetheshit">
-                        <div class="thumb">
-                            <div data-picture data-alt="">
-                                <div data-src="img/portfolio-5.jpg"></div>
-                                
-                                <!--[if (lt IE 9) & (!IEMobile)]>
-                                <div data-src="img/portfolio-5.jpg"></div>
-                                <![endif]-->
-                                
-                                <noscript>
-                                    <img src="img/portfolio-5.jpg" alt="" />
-                                </noscript>
-                            </div>
-                        </div>
-
-                        <div class="project-content-container">
-                            <div class="project-content">
-                                <div class="table">
-                                    <div class="table-cell">
-                                        <h2 class="thumbnail-title">Other Projects</h2>
-                                        
-                                        <p class="thumbnail-description">Crossbow Modeling, Gyroscope, Shigley Hauler Design</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="overlay"></div>
-                    </a>
-                </article>
-                <article class="project cf">
-                    <a href="https://www.hardwareinterviews.fyi/" title="Chamba para Creativos">
-                        <div class="thumb">
-                            <div data-picture data-alt="">
-                                <div data-src="img/portfolio-6.jpg"></div>
-                                
-                                <!--[if (lt IE 9) & (!IEMobile)]>
-                                <div data-src="img/portfolio-6.jpg"></div>
-                                <![endif]-->
-                                
-                                <noscript>
-                                    <img src="img/portfolio-6.jpg" alt="" />
-                                </noscript>
-                            </div>
-                        </div>
-
-                        <div class="project-content-container">
-                            <div class="project-content">
-                                <div class="table">
-                                    <div class="table-cell">
-                                        <h2 class="thumbnail-title">Interview Me</h2>
-                                        
-                                        <p class="thumbnail-description">User Research, Hardware Technical Interviewing</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="overlay"></div>
-                    </a>
-                </article>
-            <!--END .projects-feed-->
-            </div>
-                        
-        <!--END .site-content-->
-        </section>
-
-        <br>
-    <!--END .site-container-->
-    </div>
-
-    <script src="scripts/jquery-2.1.4.min.js"></script>
-    <script src="scripts/jquery.fitvids.js"></script>
-    <script src="scripts/jquery.imagesloaded.min.js"></script>
-    <script src="scripts/main.js"></script>  
- 
-
+  <footer>&copy; Benji Chia. All rights reserved.</footer>
 </body>
 </html>
